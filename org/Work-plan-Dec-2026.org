@@ -1,0 +1,36 @@
+#+TITLE: Work plan Dec 2026
+#+AUTHOR: Anton Antonov
+#+EMAIL: antononcube@posteo.net
+#+TODO: TODO ONGOING MAYBE | DONE CANCELED
+#+OPTIONS: toc:1 num:0
+
+** Speed comparisons of Mutsu, Rakudo, and Rakupp [0%] [0/13]
+   - [ ] Arithmetic expressions brute force search
+   - [ ] Numerical integration
+   - [ ] Quantile regression
+     - For the B-splines
+   - [ ] Chemical equation balancing
+     - Grammar and matrix computations
+   - [ ] Numeric-word-forms conversion
+     - Multi-role composite grammar parsing
+   - [ ] Functional parsers
+     - Using functional parsers for custom data-retrieval based parsing
+     - E.g. Geographic names
+   - [ ] Graphs
+     - Finding paths
+     - Knight-tour solution
+   - [ ] Tries with frequencies
+   - [ ] Association rule learning
+     - [ ] Apriori
+     - [ ] Eclat
+   - [ ] Sparse matrix recommender
+     - Which data?
+   - [ ] Latent Semantic Analysis (LSA)
+     - Over the official Raku docs.
+   - [ ] Clustering
+     - [ ] K-means
+     - [ ] Bisecting K-means
+   - [ ] Multi-dimensional plots for the results
+     - [ ] Parallel-axis-plot
+     - [ ] Radial-axis-plot
+   - [ ] Wolfram Language (WL) should be included in the comparisons at some point
