@@ -6,11 +6,11 @@ my %*SUB-MAIN-OPTS = :named-anywhere;
 
 #| Brute force of arithmetic expressions that yield target result.
 sub MAIN(
-        Numeric:D $target,                #= Target numerical result.
-        Str:D :$digits = '123456789',     #= Digits to use in the arithmetic expressions (order is preserved).
-        UInt:D :s(:$sample-size) = 1_000, #= Sample of candidates to check.
-        Numeric:D :tol(:$tolerance) = 1,  #= Tolerance of found candidates.
-        UInt:D :d(:$degree) = 1,          #= Number of cores to use for parallel computations.
+        Numeric:D $target = 1013,          #= Target numerical result.
+        Str:D :$digits = '3456789',        #= Digits to use in the arithmetic expressions (order is preserved).
+        UInt:D :s(:$sample-size) = 10_000, #= Sample of candidates to check.
+        Numeric:D :tol(:$tolerance) = 1 ,  #= Tolerance of found candidates.
+        UInt:D :d(:$degree) = 1,           #= Number of cores to use for parallel computations.
          ) {
 
     use MONKEY-SEE-NO-EVAL;
