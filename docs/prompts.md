@@ -22,3 +22,7 @@ Ok. For the option --echo, true by default print out which script is timed.
 ```text
 For each record add key/column "os" that has the value `raku -e 'say $*DISTRO'`.
 ```
+
+```text
+Make sure the script works on macOS 27+ with zsh. E.g. replace `mapfile` with appropriate command when working in macOS.
+```

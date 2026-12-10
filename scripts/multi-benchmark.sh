@@ -1,7 +1,7 @@
-#!/usr/bin/env bash
+#!/usr/bin/env zsh
 # Benchmark every .raku file in Raku/<computation-type>/.
 
-set -euo pipefail
+setopt ERR_EXIT NO_UNSET PIPE_FAIL
 
 usage() {
     cat <<'EOF'
@@ -27,6 +27,10 @@ die() {
     printf 'Error: %s\n' "$*" >&2
     exit 1
 }
+
+# EPOCHREALTIME is supplied by zsh's standard datetime module, including the
+# zsh version shipped with macOS.
+zmodload zsh/datetime || die 'could not load zsh datetime support'
 
 json_escape() {
     local value=$1
@@ -87,7 +91,7 @@ command -v "$implementation" >/dev/null 2>&1 || die "'$implementation' is not av
 command -v raku >/dev/null 2>&1 || die "'raku' is required to determine the operating system"
 operating_system=$(raku -e 'say $*DISTRO') || die 'could not determine the operating system'
 
-script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+script_dir=$(cd -- "$(dirname -- "$0")" && pwd)
 repo_dir=$(cd -- "$script_dir/.." && pwd)
 raku_dir="$repo_dir/Raku"
 [[ -d $raku_dir ]] || die "Raku directory not found: $raku_dir"
@@ -97,7 +101,9 @@ output_dir=$(dirname -- "$output")
 temporary_output=$(mktemp "${output}.tmp.XXXXXX") || die 'could not create temporary output file'
 trap 'rm -f -- "$temporary_output"' EXIT
 
-mapfile -d '' scripts < <(find "$raku_dir" -type f -name '*.raku' -print0 | sort -z)
+# zsh glob qualifiers provide a sorted recursive file list without Bash's
+# mapfile or GNU sort -z, neither of which is available by default on macOS.
+scripts=("$raku_dir"/**/*.raku(N.))
 ((${#scripts[@]})) || die "no .raku scripts found under $raku_dir"
 
 printf '[\n' > "$temporary_output"
