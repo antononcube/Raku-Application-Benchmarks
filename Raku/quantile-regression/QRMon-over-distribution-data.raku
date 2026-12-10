@@ -14,20 +14,29 @@ my @chebyshev-polynomials = (^10).map(-> $order { -> $x { chebyshev-t($order, $x
 
 #say "Number of Chebyshev polynomials {@chebyshev-polynomials.elems}";
 
-my @probs = 0.1, 0.5, 0.9;
+my @probs = 0.1, 0.3, 0.5, 0.7, 0.9;
 
 # say "Probabilities {@probs}";
 
 # We use the plot in order to measure the evaluation of the regression quantiles over the data.
 # Those regression quantiles are weighted sums of Chebyshev polynomials.
 
-my $obj =
+my $obj1 =
         Math::Regressionizer.new(@dist-data)
                 .echo-data-summary()
                 .quantile-regression-fit(@chebyshev-polynomials, :@probs)
-                .least-squares-fit(@chebyshev-polynomials)
         .plot(
-                title => "Quantile Regression and Least Squares fitting using Chebyshev polynomials",
+                title => "Quantile Regression using Chebyshev polynomials",
                 :4lineWidth,
-                div-id => 'dist-data-fit'
+                div-id => 'dist-data-fit-1'
+                );
+
+my $obj2 =
+        Math::Regressionizer.new(@dist-data)
+                .echo-data-summary()
+                .quantile-regression(12, :@probs)
+        .plot(
+                title => "Quantile Regression using B-splines",
+                :4lineWidth,
+                div-id => 'dist-data-fit-2'
                 )
