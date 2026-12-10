@@ -4,7 +4,8 @@
 #+TODO: TODO ONGOING MAYBE | DONE CANCELED
 #+OPTIONS: toc:1 num:0
 
-* Speed comparisons of Rakudo, Rakupp, and Mutsu [42%] [6/14]
+* Speed comparisons of Rakudo, Rakupp, and Mutsu [0%] [0/3]
+** TODO Benchmark scripts [58%] [7/12]
 - [X] Arithmetic expressions brute force search
 - [X] Association rule learning
   - [X] Apriori
@@ -22,9 +23,9 @@
   - Knight-tour solution
 - [ ] Latent Semantic Analysis (LSA)
   - Over the official Raku docs.
-- [-] Numerical integration
+- [X] Numerical integration
   - [X] 1D integration
-  - [ ] nD integration
+  - [X] nD integration
 - [X] Quantile regression
   - [X] For Chebyshev polynomials
   - [X] For B-splines
@@ -36,7 +37,16 @@
 - [X] Tries with frequencies
   - [X] Pure Raku implementation
   - [X] NativeCall implementation
+** TODO Driver scripts [%] [/] 
+- [ ] Main benchmark running script
+- [ ] Package installation script
+** TODO Additional features [%] [/]
+- [ ] Wolfram Language (WL) should be included in the comparisons at
+  some point
+* TODO Documentation [0%] [0/2]
 - [ ] Multi-dimensional plots for the results
   - [ ] Parallel-axis-plot
   - [ ] Radial-axis-plot
-- [ ] Wolfram Language (WL) should be included in the comparisons at some point
+- [ ] Comprehensive README
+- [ ] Raku-advent blog post
+
