@@ -26,3 +26,19 @@ For each record add key/column "os" that has the value `raku -e 'say $*DISTRO'`.
 ```text
 Make sure the script works on macOS 27+ with zsh. E.g. replace `mapfile` with appropriate command when working in macOS.
 ```
+
+----
+
+## Jupyter notebook with speed statistics
+
+```text
+In the directory "./docs" make the Jupyter notebok "Raku-implementations-speed-stats.ipynb" that:
+
+- Ingests the macOS JSON files from the directory "./data"
+- Joins them
+- The joined data structure is an array of hashmaps, each hasmap with keys "implementation", "computation-type", and "time"&#x20;
+
+* Makes corresponding statisics plots:
+  - Bar-chart per "computation-type" and "implementation"
+  - Polar-axis-plot in which each axis corresponds to "computation-type", the values are time, and the data groups are by "implementation"
+```
