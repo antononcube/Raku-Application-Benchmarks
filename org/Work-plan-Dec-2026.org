@@ -4,38 +4,39 @@
 #+TODO: TODO ONGOING MAYBE | DONE CANCELED
 #+OPTIONS: toc:1 num:0
 
-** Speed comparisons of Rakudo, Rakupp, and Mutsu [38%] [5/13]
-   - [X] Arithmetic expressions brute force search
-   - [X] Association rule learning
-      - [X] Apriori
-      - [X] Eclat
-   - [X] Chemical equation balancing
-     - Grammar and matrix computations
-   - [ ] Clustering
-     - [ ] K-means
-     - [ ] Bisecting K-means
-   - [ ] Functional parsers
-     - Using functional parsers for custom data-retrieval based parsing
-     - E.g. Geographic names
-   - [ ] Graphs
-     - Finding paths
-     - Knight-tour solution
-   - [ ] Latent Semantic Analysis (LSA)
-     - Over the official Raku docs.
-   - [-] Numerical integration
-     - [X] 1D integration
-     - [ ] nD integration
-   - [-] Quantile regression
-     - [X] For Chebyshev polynomials
-     - [ ] For B-splines
-   - [X] Numeric-word-forms conversion
-     - Multi-role composite grammar parsing
-   - [ ] Sparse matrix recommender
-     - Which data?
-   - [X] Tries with frequencies
-     - [X] Pure Raku implementation
-     - [X] NativeCall implementation
-   - [ ] Multi-dimensional plots for the results
-     - [ ] Parallel-axis-plot
-     - [ ] Radial-axis-plot
-   - [ ] Wolfram Language (WL) should be included in the comparisons at some point
+* Speed comparisons of Rakudo, Rakupp, and Mutsu [42%] [6/14]
+- [X] Arithmetic expressions brute force search
+- [X] Association rule learning
+  - [X] Apriori
+  - [X] Eclat
+- [X] Chemical equation balancing
+  - Grammar and matrix computations
+- [ ] Clustering
+  - [ ] K-means
+  - [ ] Bisecting K-means
+- [ ] Functional parsers
+  - Using functional parsers for custom data-retrieval based parsing
+  - E.g. Geographic names
+- [ ] Graphs
+  - Finding paths
+  - Knight-tour solution
+- [ ] Latent Semantic Analysis (LSA)
+  - Over the official Raku docs.
+- [-] Numerical integration
+  - [X] 1D integration
+  - [ ] nD integration
+- [X] Quantile regression
+  - [X] For Chebyshev polynomials
+  - [X] For B-splines
+- [X] Numeric-word-forms conversion
+  - Multi-role composite grammar parsing
+  - Using Armenian with automatic language detection
+- [ ] Sparse matrix recommender
+  - Which data?
+- [X] Tries with frequencies
+  - [X] Pure Raku implementation
+  - [X] NativeCall implementation
+- [ ] Multi-dimensional plots for the results
+  - [ ] Parallel-axis-plot
+  - [ ] Radial-axis-plot
+- [ ] Wolfram Language (WL) should be included in the comparisons at some point
