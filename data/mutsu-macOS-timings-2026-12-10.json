@@ -1,12 +1,14 @@
 [
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"association-rules","script-name":"Frequent-sets.raku","time":4.338690},
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"number-theory","script-name":"Brute-force-expressions-search.raku","time":5.543992},
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"numeric-word-forms","script-name":"Armenian-number-parsing.raku","time":0.905182},
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"1D-integrals.raku","time":8.242141},
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"nD-integrals.raku","time":1.958116},
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"parsers","script-name":"Geographic-names.raku","time":2.323860},
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation-native.raku","time":54.147505},
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation.raku","time":66.080091},
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"quantile-regression","script-name":"QRMon-over-distribution-data.raku","time":19.363881},
-  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"stoichiometry","script-name":"Balance-chemical-equations.raku","time":0.277652}
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"association-rules","script-name":"Frequent-sets.raku","time":4.416866},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"clustering","script-name":"Find-clusters.raku","time":27.533074},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"data-ingestion","script-name":"Find-imports.raku","time":1.78},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"number-theory","script-name":"Brute-force-expressions-search.raku","time":5.840131},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"numeric-word-forms","script-name":"Armenian-number-parsing.raku","time":1.441785},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"1D-integrals.raku","time":8.991098},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"nD-integrals.raku","time":1.949963},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"parsers","script-name":"Geographic-names.raku","time":2.355274},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation-native.raku","time":53.833422},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation.raku","time":66.983709},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"quantile-regression","script-name":"QRMon-over-distribution-data.raku","time":19.743469},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"stoichiometry","script-name":"Balance-chemical-equations.raku","time":0.412199}
 ]
