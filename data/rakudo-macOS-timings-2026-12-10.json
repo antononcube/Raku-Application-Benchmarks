@@ -1,0 +1,12 @@
+[
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"association-rules","script-name":"Frequent-sets.raku","time":2.285668},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"number-theory","script-name":"Brute-force-expressions-search.raku","time":35.305624},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"numeric-word-forms","script-name":"Armenian-number-parsing.raku","time":13.844334},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"1D-integrals.raku","time":5.026494},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"nD-integrals.raku","time":1.528754},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"parsers","script-name":"Geographic-names.raku","time":7.419784},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation-native.raku","time":2.405366},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation.raku","time":16.824472},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"quantile-regression","script-name":"QRMon-over-distribution-data.raku","time":8.220994},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"stoichiometry","script-name":"Balance-chemical-equations.raku","time":0.517047}
+]

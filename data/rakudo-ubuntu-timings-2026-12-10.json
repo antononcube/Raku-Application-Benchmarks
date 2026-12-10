@@ -1,0 +1,11 @@
+[
+  {"implementation":"rakudo","os":"ubuntu (26.04.1.LTS.Resolute.Raccoon)","computation-type":"association-rules","script-name":"Frequent-sets.raku","time":2.727596},
+  {"implementation":"rakudo","os":"ubuntu (26.04.1.LTS.Resolute.Raccoon)","computation-type":"number-theory","script-name":"Brute-force-expressions-search.raku","time":36.448368},
+  {"implementation":"rakudo","os":"ubuntu (26.04.1.LTS.Resolute.Raccoon)","computation-type":"numeric-word-forms","script-name":"Armenian-number-parsing.raku","time":3.072985},
+  {"implementation":"rakudo","os":"ubuntu (26.04.1.LTS.Resolute.Raccoon)","computation-type":"numerical-integration","script-name":"Benchmark.raku","time":5.273124},
+  {"implementation":"rakudo","os":"ubuntu (26.04.1.LTS.Resolute.Raccoon)","computation-type":"parsers","script-name":"Geographic-names.raku","time":0.604676},
+  {"implementation":"rakudo","os":"ubuntu (26.04.1.LTS.Resolute.Raccoon)","computation-type":"prefix-trees","script-name":"Trie-creation-native.raku","time":2.057624},
+  {"implementation":"rakudo","os":"ubuntu (26.04.1.LTS.Resolute.Raccoon)","computation-type":"prefix-trees","script-name":"Trie-creation.raku","time":17.511533},
+  {"implementation":"rakudo","os":"ubuntu (26.04.1.LTS.Resolute.Raccoon)","computation-type":"quantile-regression","script-name":"QRMon-over-distribution-data.raku","time":8.994973},
+  {"implementation":"rakudo","os":"ubuntu (26.04.1.LTS.Resolute.Raccoon)","computation-type":"stoichiometry","script-name":"Balance-chemical-equations.raku","time":0.634577}
+]
