@@ -4,8 +4,8 @@
 #+TODO: TODO ONGOING MAYBE | DONE CANCELED
 #+OPTIONS: toc:1 num:0
 
-* TODO Speed comparisons of Rakudo, Rakupp, and Mutsu [0%] [0/3]
-** TODO Benchmark scripts [61%] [8/13]
+* TODO Speed comparisons of Rakudo, Rakupp, and Mutsu [33%] [1/3]
+** TODO Benchmark scripts [69%] [9/13]
 - [X] Arithmetic expressions brute force search
 - [X] Association rule learning
   - [X] Apriori
@@ -23,11 +23,13 @@
 - [ ] Functional parsers
   - Using functional parsers for custom data-retrieval based parsing
   - E.g. Geographic names
-- [ ] Graphs
-  - Finding paths
-  - Knight-tour solution
+- [-] Graphs
+  - [X] Finding shortest path over grid graph
+  - [ ] Finding multiple paths over a random graph?
+  - [ ] Knight-tour solution?
 - [ ] Latent Semantic Analysis (LSA)
   - Over the official Raku docs.
+  - I am not sure is the LSA benchmark needed -- SMR applies LSI functions
 - [X] Numerical integration
   - [X] 1D integration
   - [X] nD integration
@@ -37,22 +39,27 @@
 - [X] Numeric-word-forms conversion
   - Multi-role composite grammar parsing
   - Using Armenian with automatic language detection
-- [ ] Sparse matrix recommender
-  - Which data?
+- [X] Sparse matrix recommender
+  - Make a classifier with Titanic data and test it
 - [X] Tries with frequencies
   - [X] Pure Raku implementation
   - [X] NativeCall implementation
-** TODO Driver scripts [50%] [1/2] 
+** DONE Driver scripts [100%] [2/2] 
 - [X] Main benchmark running script
-- [ ] Package installation script
-** TODO Additional features [%] [/]
+- [X] Package installation scripts
+  - [X] Rakudo
+  - [X] Rakupp
+  - [X] Mutsu
+** TODO Additional features [0%] [0/3]
 - [ ] Wolfram Language (WL) should be included in the comparisons at
   some point
-* TODO Documentation [33%] [1/3]
+- [ ] GitHub actions
+- [ ] Sparrow CI
+* TODO Documentation [66%] [2/3]
 - [X] Multi-dimensional plots for the results
   - [X] Bar-chart
-  - [X] Parallel-axis-plot
   - [X] Radial-axis-plot
-- [ ] Comprehensive README
+  - [X] Parallel-axis-plot
+- [X] Comprehensive README
 - [ ] Raku-advent blog post
 
