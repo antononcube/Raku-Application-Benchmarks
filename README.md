@@ -39,8 +39,9 @@ Use one of the Jupyter notebooks to make plots with the benchmark statists:
 
 ## Benchmark description
 
-The benchmark is done from the perspective of a ***research scientist*** *wanting* to use Raku for doing mathematics, data science, and machine learning.
+The benchmark is done from the perspective of a ***research scientist*** *wanting* to use Raku for doing mathematics, data science, and machine learning.  
 
+*..TBF...*
 
 ---
 
