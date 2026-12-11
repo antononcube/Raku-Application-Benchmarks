@@ -1,0 +1,16 @@
+[
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"association-rules","script-name":"Frequent-sets.raku","time":2.539142},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"clustering","script-name":"Find-clusters.raku","time":7.914131},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"data-ingestion","script-name":"File-imports.raku","time":1.013103},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"graphs","script-name":"Grid-graph-shortest-path.raku","time":8.801216},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"number-theory","script-name":"Brute-force-expressions-search.raku","time":35.200283},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"numeric-word-forms","script-name":"Armenian-number-parsing.raku","time":3.159120},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"1D-integrals.raku","time":5.314229},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"nD-integrals.raku","time":1.499305},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"parsers","script-name":"Geographic-names.raku","time":0.825635},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation-native.raku","time":1.940390},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation.raku","time":16.372328},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"quantile-regression","script-name":"Quantile-regression-fittings.raku","time":8.021269},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"recommender-systems","script-name":"Classification.raku","time":6.567121},
+  {"implementation":"rakudo","os":"macos (27.2.1)","computation-type":"stoichiometry","script-name":"Balance-chemical-equations.raku","time":0.545704}
+]

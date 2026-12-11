@@ -1,0 +1,16 @@
+[
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"association-rules","script-name":"Frequent-sets.raku","time":4.415685},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"clustering","script-name":"Find-clusters.raku","time":32.453128},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"data-ingestion","script-name":"File-imports.raku","time":1.965093},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"graphs","script-name":"Grid-graph-shortest-path.raku","time":31.790416},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"number-theory","script-name":"Brute-force-expressions-search.raku","time":5.499286},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"numeric-word-forms","script-name":"Armenian-number-parsing.raku","time":1.348494},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"1D-integrals.raku","time":8.988154},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"numerical-integration","script-name":"nD-integrals.raku","time":1.969354},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"parsers","script-name":"Geographic-names.raku","time":2.382072},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation-native.raku","time":55.969018},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"prefix-trees","script-name":"Trie-creation.raku","time":67.441359},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"quantile-regression","script-name":"Quantile-regression-fittings.raku","time":19.913550},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"recommender-systems","script-name":"Classification.raku","time":12.787287},
+  {"implementation":"mutsu","os":"macos (27.2.1)","computation-type":"stoichiometry","script-name":"Balance-chemical-equations.raku","time":0.415139}
+]
