@@ -42,3 +42,20 @@ In the directory "./docs" make the Jupyter notebok "Raku-implementations-speed-s
   - Bar-chart per "computation-type" and "implementation"
   - Polar-axis-plot in which each axis corresponds to "computation-type", the values are time, and the data groups are by "implementation"
 ```
+
+---
+
+## Docker file
+
+```text
+Make a Docker file that:
+- Uses "rakudo-star:latest"
+- Clones the repository "https://github.com/antononcube/Raku-Application-Benchmarks" in the home directory 
+- Runs the scripts runs the scripts:
+    - "~/Raku-Application-Benchmarks/scripts/mutsu-clone-and-install.sh"
+    - "~/Raku-Application-Benchmarks/scripts/rakupp-clone-and-install.sh"
+- Runs the package instllation scripts:
+    - "~/Raku-Application-Benchmarks/scripts/rakudo-package-installation.sh"
+    - "~/Raku-Application-Benchmarks/scripts/rakupp-package-installation.sh"
+    - "~/Raku-Application-Benchmarks/scripts/mutsu-package-installation.sh"
+```
