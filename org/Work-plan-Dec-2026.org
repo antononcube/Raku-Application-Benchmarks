@@ -44,13 +44,16 @@
 - [X] Tries with frequencies
   - [X] Pure Raku implementation
   - [X] NativeCall implementation
-** DONE Driver scripts [100%] [2/2] 
+** DONE Driver scripts [100%] [4/4] 
 - [X] Main benchmark running script
 - [X] Package installation scripts
   - [X] Rakudo
   - [X] Rakupp
   - [X] Mutsu
-** TODO Additional features [0%] [0/3]
+- [X] Rakupp installation
+- [X] Mutsu installation
+** TODO Additional features [25%] [1/4]
+- [X] Docker file
 - [ ] Wolfram Language (WL) should be included in the comparisons at
   some point
 - [ ] GitHub actions
