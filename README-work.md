@@ -82,7 +82,11 @@ K-means is the basic one.
 
 ### Data ingestion
 
-*TBD*
+**Script:** [File-imports.raku](./Raku/data-ingestion/File-imports.raku)
+
+**Why:** Loading data from common interchange formats is a prerequisite for most data-science workflows.
+
+**What:** The same collection of 5,000 three-dimensional points is imported from JSON and CSV files using `Data::Importers`.
 
 ### Graph
 
@@ -102,27 +106,56 @@ $g.find-shortest-path('1_1', '8_12')
 
 ### Number theory
 
-*TBD*
+**Script:** [Brute-force-expressions-search.raku](./Raku/number-theory/Brute-force-expressions-search.raku)
+
+**Why:** Searching arithmetic expressions is a combinatorial task that combines candidate generation with repeated numerical evaluation.
+
+**What:** A sample of expressions formed from ordered digits, concatenation, arithmetic operators, and factorials is evaluated; expressions whose values are within a requested tolerance of a target are reported. For example, the following expressions that evaluate to `2027` were found using that brute force search script:
 
 ```raku
 use Math::NumberTheory;
 
-factor-integer(33782002323272)
+#factor-integer(33782002323272)
+sub postfix:<!>(UInt:D $n) { [*] 1..$n }
+[ 
+    1 * 2! * 3 / 4! * 5! * 67 + 8 + 9,
+    12 * 3! * 4! + 5 * 6 * 7 + 89,
+    1**2**3 /4 * 5! * 67 + 8 + 9,
+    1 * 2! * 3 / 4! * 5! * 67 + 8 + 9,
+    1 + 2**3! + 45*6*7 + 8 * 9,
+    1 + 2 * (3 - 4 + 5! * 67 / 8 + 9),
+    -1 + 2 * (3! * 45 + 6! + 7 + 8 + 9),
+    98 + 76 +5 + 43 ** 2-1,
+    98 * 7 + 6! + 5**4 - 3! + 2! * 1,
+]
 ```
 
 ### Numeric word forms
 
-*TBD*
+**Script:** [Armenian-number-parsing.raku](./Raku/numeric-word-forms/Armenian-number-parsing.raku)
+
+**Why:** Converting between numbers and natural-language forms is useful in multilingual data processing and exercises grammar-based parsing.
+
+**What:** A collection of Armenian number phrases, spanning small values through billions, is parsed into numeric values with `Lingua::NumericWordForms`.
 
 ```raku
 use Lingua::NumericWordForms;
 
-from-numeric-word-form(['three hundred and twenty eight', 'два милиона осемстотин и двадесет хиляди и четиридесет и седем']):pairs
+[
+    'three hundred and twenty eight', 
+    'два милиона осемстотин и двадесет хиляди и четиридесет и седем', 
+    'երկու հազար յոթանասուն-երկու'
+]
+==> from-numeric-word-form(:pairs)
 ```
 
 ### Numerical integration
 
-*TBD*
+**Scripts:** [1D-integrals.raku](./Raku/numerical-integration/1D-integrals.raku) and [nD-integrals.raku](./Raku/numerical-integration/nD-integrals.raku)
+
+**Why:** Numerical integration is a common scientific-computing operation with different accuracy and performance trade-offs among algorithms.
+
+**What:** The benchmark evaluates one-dimensional polynomial, singular, improper, and trigonometric integrals with several quadrature rules, and two- and three-dimensional integrals with Monte Carlo, adaptive, and multidimensional methods.
 
 ```raku
 use Math::NIntegrate;
@@ -132,19 +165,35 @@ nintegrate({ $^x.sqrt }, <x 0 10>, method => 'lobatto-kronrod-rule');
 
 ### Parsers
 
-*TBD*
+**Script:** [Geographic-names.raku](./Raku/parsers/Geographic-names.raku)
+
+**Why:** Parsing semi-structured names is a routine data-cleaning task and tests grammar-based matching over ambiguous input.
+
+**What:** City, state, and country-name variants are parsed with `DSL::Entity::Geographics`; the benchmark records unsuccessful parses across the input collection.
 
 ### Prefix trees (tries-with-frequencies)
 
-*TBD*
+**Scripts:** [Trie-creation.raku](./Raku/prefix-trees/Trie-creation.raku) and [Trie-creation-native.raku](./Raku/prefix-trees/Trie-creation-native.raku)
+
+**Why:** Tries are useful for prefix lookup, tokenization, and frequency-based text analysis; their construction highlights both allocation and character-processing costs.
+
+**What:** Tries are built from progressively larger samples of the system word list using the pure-Raku and native implementations of `ML::TriesWithFrequencies`.
 
 ### Quantile regression
 
-*TBD*
+**Script:** [Quantile-regression-fittings.raku](./Raku/quantile-regression/Quantile-regression-fittings.raku)
+
+**Why:** Quantile regression describes the conditional distribution of a response, rather than only its mean, and is useful for noisy scientific data.
+
+**What:** Multiple quantiles are fitted to synthetic heteroscedastic data using Chebyshev-polynomial and B-spline bases with `Math::Regressionizer`.
 
 ### Recommender systems
 
-*TBD*
+**Script:** [Classification.raku](./Raku/recommender-systems/Classification.raku)
+
+**Why:** Recommender-style sparse-matrix methods can also support nearest-neighbor classification from categorical profiles.
+
+**What:** A sparse matrix recommender is built from the Titanic data set and used to predict passenger survival for one profile and a sample of 100 profiles.
 
 ### Stoichiometry
 
