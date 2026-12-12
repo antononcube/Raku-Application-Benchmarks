@@ -37,14 +37,6 @@ Use one of the Jupyter notebooks to make plots with the benchmark statists:
 
 ---
 
-## Benchmark description
-
-The benchmark is done from the perspective of a ***research scientist*** *wanting* to use Raku for doing mathematics, data science, and machine learning.  
-
-*..TBF...*
-
----
-
 ## Speed comparison data
 
 ### **On 2026-12-11**
@@ -60,6 +52,116 @@ The radial-axis-plot is done with logarithm (`.log(10)`) of the time values:
 ---
 
 [***Older benchmark results***](./docs/Older-benchmark-stats.md)
+
+---
+
+## Benchmark description
+
+The benchmark is done from the perspective of a ***research scientist*** *wanting* to use Raku for doing mathematics, data science, and machine learning.
+
+### Association rules learning
+
+**Script:** [Frequent-sets.raku](./Raku/association-rules/Frequent-sets.raku)
+
+**Why:** [Association Rule Learning (ARL)](https://en.wikipedia.org/wiki/Association_rule_learning) (aka "market basket analysis") 
+is a true data mining method for finding quantifiable relationships in data. For example, for a given table of daily grocery store purchases can answer questions like:
+
+> - Which groups of items are frequently bought together? (More than 1000 times or more 0.01%.)
+> - What is the confidence that if peanut butter and jelly are purchased bread is also purchased?
+
+**What:** Frequent sets found with both Apriori and Eclat algorithms are benchmarked using Titanic data.
+
+### Clustering
+
+**Script:** [Find-clusters.raku](./Raku/clustering/Find-clusters.raku)
+
+**Why:** Clustering is a fundamental Machine Learning (ML) method. There are multiple clustering algorithms.
+K-means is the basic one.
+
+**What:** K-means of 1000 3D points is benchmarked.
+
+### Data ingestion
+
+*TBD*
+
+### Graph
+
+**Script:** [Grid-graph-shortest-path.raku](./Raku/graphs/Grid-graph-shortest-path.raku)
+
+**Why:** Graph theory is both mathematical and computer-sciency. It provides algorithms for many applied mathematics problems.
+
+**What:** Finding the shortest path between two nodes of a [grid graph](https://en.wikipedia.org/wiki/Lattice_graph). Here is a smaller grid-graph example:
+
+```raku
+use Graph;
+use Graph::Classes;
+
+my $g = Graph::Grid.new(10, 20);
+$g.find-shortest-path('1_1', '8_12')
+```
+
+### Number theory
+
+*TBD*
+
+```raku
+use Math::NumberTheory;
+
+factor-integer(33782002323272)
+```
+
+### Numeric word forms
+
+*TBD*
+
+```raku
+use Lingua::NumericWordForms;
+
+from-numeric-word-form(['three hundred and twenty eight', 'два милиона осемстотин и двадесет хиляди и четиридесет и седем']):pairs
+```
+
+### Numerical integration
+
+*TBD*
+
+```raku
+use Math::NIntegrate;
+
+nintegrate({ $^x.sqrt }, <x 0 10>, method => 'lobatto-kronrod-rule');
+```
+
+### Parsers
+
+*TBD*
+
+### Prefix trees (tries-with-frequencies)
+
+*TBD*
+
+### Quantile regression
+
+*TBD*
+
+### Recommender systems
+
+*TBD*
+
+### Stoichiometry
+
+**Why:** Balancing chemical equations is often taught in chemistry classes to be done by trial and error.
+(Solving a linear [Diophantine equation](https://en.wikipedia.org/wiki/Diophantine_equation).)
+A chemical equations balancer (i) can compute molecular masses, (ii) can parse chemical formulas, and (iii) can solve linear systems of equations.
+
+**What:** Each equation of a collection of non-balanced chemical equations is balanced. The balancing coefficients are found using the package "Chemistry::Stoichiometry", [AAp1]. The equation balancing process includes parsing of the chemical formulas and solving linear system of equations. For example:
+
+```raku
+use Chemistry::Stoichiometry;
+
+# A classic redox (oxidation-reduction) titration reaction used in analytical chemistry 
+# to measure the concentration of an oxidizing agent, a process known as iodometry.
+balance-chemical-equation('K2Cr2O7 + H2SO4 + KI = K2SO4 + Cr2(SO4)3 + I2 + H2O')
+```
+
 
 ----
 
