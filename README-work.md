@@ -169,7 +169,14 @@ nintegrate({ $^x.sqrt }, <x 0 10>, method => 'lobatto-kronrod-rule');
 
 **Why:** Parsing semi-structured names is a routine data-cleaning task and tests grammar-based matching over ambiguous input.
 
-**What:** City, state, and country-name variants are parsed with `DSL::Entity::Geographics`; the benchmark records unsuccessful parses across the input collection.
+**What:** City, state, and country-name variants are parsed with `DSL::Entity::Geographics`; the benchmark records unsuccessful parses across the input collection. 
+Here is an example of messy geographical location spec (i.e. multi-word names without separating commas):
+
+```raku
+use DSL::Entity::Geographics;
+
+entity-city-and-state-name('Fort Lauderdale Florida United States of America');
+```
 
 ### Prefix trees (tries-with-frequencies)
 
@@ -178,6 +185,16 @@ nintegrate({ $^x.sqrt }, <x 0 10>, method => 'lobatto-kronrod-rule');
 **Why:** Tries are useful for prefix lookup, tokenization, and frequency-based text analysis; their construction highlights both allocation and character-processing costs.
 
 **What:** Tries are built from progressively larger samples of the system word list using the pure-Raku and native implementations of `ML::TriesWithFrequencies`.
+
+
+```raku
+use ML::TriesWithFrequencies;
+
+my @words = <bar barman bask bell best>;
+
+# Make a trie, shrink it, and print it
+trie-create-by-split( @words ).shrink.form
+```
 
 ### Quantile regression
 

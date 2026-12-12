@@ -104,7 +104,7 @@ my $g = Graph::Grid.new(10, 20);
 $g.find-shortest-path('1_1', '8_12')
 ```
 ```
-# [1_1 1_2 1_3 1_4 1_5 2_5 2_6 2_7 3_7 3_8 3_9 3_10 4_10 5_10 5_11 6_11 6_12 7_12 8_12]
+# [1_1 1_2 1_3 1_4 2_4 2_5 3_5 3_6 3_7 4_7 4_8 5_8 5_9 5_10 6_10 6_11 6_12 7_12 8_12]
 ```
 
 ### Number theory
@@ -181,7 +181,17 @@ nintegrate({ $^x.sqrt }, <x 0 10>, method => 'lobatto-kronrod-rule');
 
 **Why:** Parsing semi-structured names is a routine data-cleaning task and tests grammar-based matching over ambiguous input.
 
-**What:** City, state, and country-name variants are parsed with `DSL::Entity::Geographics`; the benchmark records unsuccessful parses across the input collection.
+**What:** City, state, and country-name variants are parsed with `DSL::Entity::Geographics`; the benchmark records unsuccessful parses across the input collection. 
+Here is an example of messy geographical location spec (i.e. multi-word names without separating commas):
+
+```raku
+use DSL::Entity::Geographics;
+
+entity-city-and-state-name('Fort Lauderdale Florida United States of America');
+```
+```
+# United_States.Florida.Fort_Lauderdale
+```
 
 ### Prefix trees (tries-with-frequencies)
 
@@ -190,6 +200,27 @@ nintegrate({ $^x.sqrt }, <x 0 10>, method => 'lobatto-kronrod-rule');
 **Why:** Tries are useful for prefix lookup, tokenization, and frequency-based text analysis; their construction highlights both allocation and character-processing costs.
 
 **What:** Tries are built from progressively larger samples of the system word list using the pure-Raku and native implementations of `ML::TriesWithFrequencies`.
+
+
+```raku
+use ML::TriesWithFrequencies;
+
+my @words = <bar barman bask bell best>;
+
+# Make a trie, shrink it, and print it
+trie-create-by-split( @words ).shrink.form
+```
+```
+# TRIEROOT => 5
+# └─b => 5
+#   ├─a => 3
+#   │ ├─r => 2
+#   │ │ └─man => 1
+#   │ └─sk => 1
+#   └─e => 2
+#     ├─ll => 1
+#     └─st => 1
+```
 
 ### Quantile regression
 
