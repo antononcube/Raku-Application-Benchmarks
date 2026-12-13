@@ -15,7 +15,7 @@ Required:
 
 Options:
   --number-of-times, -n COUNT Number of runs per script (default: 1)
-  --ouput, --output, -o FILE  JSON output file (default: timings.json)
+  --output, -o FILE           JSON output file (default: timings.json)
   --echo BOOLEAN              Print each script as it is timed (default: true)
   --help, -h                  Show this help text
 
