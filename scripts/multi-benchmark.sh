@@ -90,6 +90,7 @@ esac
 command -v "$implementation" >/dev/null 2>&1 || die "'$implementation' is not available on PATH"
 command -v raku >/dev/null 2>&1 || die "'raku' is required to determine the operating system"
 operating_system=$(raku -e 'say $*DISTRO') || die 'could not determine the operating system'
+today_date=$(raku -e 'say Date.today.Str') || die "could not determine the today's date"
 
 script_dir=$(cd -- "$(dirname -- "$0")" && pwd)
 repo_dir=$(cd -- "$script_dir/.." && pwd)
@@ -129,9 +130,10 @@ for script in "${scripts[@]}"; do
 
     mean_time=$(awk -v total="$total_time" -v count="$number_of_times" 'BEGIN { printf "%.6f", total / count }')
     ((first_entry)) || printf ',\n' >> "$temporary_output"
-    printf '  {"implementation":"%s","os":"%s","computation-type":"%s","script-name":"%s","time":%s}' \
+    printf '  {"implementation":"%s","os":"%s","date":"%s","computation-type":"%s","script-name":"%s","time":%s}' \
         "$(json_escape "$implementation")" \
         "$(json_escape "$operating_system")" \
+        "$(json_escape "$today_date")" \
         "$(json_escape "$computation_type")" \
         "$(json_escape "$script_name")" \
         "$mean_time" >> "$temporary_output"
