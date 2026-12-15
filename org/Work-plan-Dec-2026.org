@@ -44,7 +44,7 @@
 - [X] Tries with frequencies
   - [X] Pure Raku implementation
   - [X] NativeCall implementation
-** DONE Driver scripts [100%] [4/4] 
+** DONE Driver scripts [100%] [5/5] 
 - [X] Main benchmark running script
 - [X] Package installation scripts
   - [X] Rakudo
@@ -52,17 +52,21 @@
   - [X] Mutsu
 - [X] Rakupp installation
 - [X] Mutsu installation
+- [X] All implementations benchmark-stats update
 ** TODO Additional features [25%] [1/4]
 - [X] Docker file
 - [ ] Wolfram Language (WL) should be included in the comparisons at
   some point
 - [ ] GitHub actions
 - [ ] Sparrow CI
-* TODO Documentation [66%] [2/3]
+* DONE Documentation [100%] [3/3]
 - [X] Multi-dimensional plots for the results
   - [X] Bar-chart
   - [X] Radial-axis-plot
   - [X] Parallel-axis-plot
 - [X] Comprehensive README
-- [ ] Raku-advent blog post
+- [X] Raku-advent blog post
+  - [X] Write content
+  - [X] Proofread / edit
+  - [X] Schedule
 
