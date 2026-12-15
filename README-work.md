@@ -39,15 +39,15 @@ Use one of the Jupyter notebooks to make plots with the benchmark statists:
 
 ## Speed comparison data
 
-### **On 2026-12-13**
+### **On 2026-12-15**
 
 *Time is given in seconds.*
 
-<table border="1"><thead><tr><th>computation-type</th><th>script-name</th><th>rakudo</th><th>rakupp</th><th>mutsu</th></tr></thead><tbody><tr><td>association-rules</td><td>Frequent-sets</td><td>2.25</td><td>1.8</td><td>4.23</td></tr><tr><td>clustering</td><td>Find-clusters</td><td>5.82</td><td>7.05</td><td>52.78</td></tr><tr><td>data-ingestion</td><td>File-imports</td><td>1.02</td><td>0.57</td><td>1.92</td></tr><tr><td>graphs</td><td>Grid-graph-shortest-path</td><td>8.76</td><td>6.24</td><td>29.45</td></tr><tr><td>number-theory</td><td>Brute-force-expressions-search</td><td>34.86</td><td>0.25</td><td>6.31</td></tr><tr><td>numeric-word-forms</td><td>Armenian-number-parsing</td><td>3.12</td><td>0.23</td><td>0.89</td></tr><tr><td>numerical-integration</td><td>1D-integrals</td><td>5.68</td><td>2.27</td><td>8.32</td></tr><tr><td>numerical-integration</td><td>nD-integrals</td><td>1.85</td><td>0.42</td><td>1.98</td></tr><tr><td>parsers</td><td>Geographic-names</td><td>0.7</td><td>0.26</td><td>1.24</td></tr><tr><td>prefix-trees</td><td>Trie-creation</td><td>17.21</td><td>28.27</td><td>60.26</td></tr><tr><td>prefix-trees</td><td>Trie-creation-native</td><td>2.06</td><td>1.84</td><td>10.32</td></tr><tr><td>quantile-regression</td><td>Quantile-regression-fittings</td><td>8.4</td><td>3.2</td><td>12.26</td></tr><tr><td>recommender-systems</td><td>Classification</td><td>6.81</td><td>3.3</td><td>11.63</td></tr><tr><td>stoichiometry</td><td>Balance-chemical-equations</td><td>0.46</td><td>0.34</td><td>0.29</td></tr></tbody></table>
+<table border="1"><thead><tr><th>computation-type</th><th>script-name</th><th>rakudo</th><th>rakupp</th><th>mutsu</th></tr></thead><tbody><tr><td>association-rules</td><td>Frequent-sets</td><td>2.19</td><td>1.52</td><td>3.74</td></tr><tr><td>clustering</td><td>Find-clusters</td><td>7.89</td><td>6.82</td><td>24.92</td></tr><tr><td>data-ingestion</td><td>File-imports</td><td>1.01</td><td>0.56</td><td>1.69</td></tr><tr><td>graphs</td><td>Grid-graph-shortest-path</td><td>8.17</td><td>5.97</td><td>22.4</td></tr><tr><td>number-theory</td><td>Brute-force-expressions-search</td><td>34.98</td><td>0.25</td><td>4.19</td></tr><tr><td>numeric-word-forms</td><td>Armenian-number-parsing</td><td>2.9</td><td>0.24</td><td>0.91</td></tr><tr><td>numerical-integration</td><td>1D-integrals</td><td>5.01</td><td>2.21</td><td>7.32</td></tr><tr><td>numerical-integration</td><td>nD-integrals</td><td>1.61</td><td>0.45</td><td>1.86</td></tr><tr><td>parsers</td><td>Geographic-names</td><td>0.67</td><td>0.28</td><td>1.23</td></tr><tr><td>prefix-trees</td><td>Trie-creation</td><td>16.66</td><td>27.3</td><td>52.48</td></tr><tr><td>prefix-trees</td><td>Trie-creation-native</td><td>1.86</td><td>1.78</td><td>9.58</td></tr><tr><td>quantile-regression</td><td>Quantile-regression-fittings</td><td>7.93</td><td>3.15</td><td>11.15</td></tr><tr><td>recommender-systems</td><td>Classification</td><td>6.51</td><td>3.24</td><td>11.08</td></tr><tr><td>stoichiometry</td><td>Balance-chemical-equations</td><td>0.45</td><td>0.07</td><td>0.31</td></tr></tbody></table>
 
 The radial-axis-plot is done with logarithm (`.log(10)`) of the time values:
 
-![](docs/img/Log10-speed-polar-plot-2026-12-13-dark-mode.png)
+![](docs/img/Log10-speed-polar-plot-2026-12-15-dark-mode.png)
 
 ---
 
