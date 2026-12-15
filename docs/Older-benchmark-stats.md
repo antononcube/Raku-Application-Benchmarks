@@ -1,4 +1,20 @@
 
+### **On 2026-12-14**
+
+*Time is given in seconds.*
+
+<table border="1"><thead><tr><th>computation-type</th><th>script-name</th><th>rakudo</th><th>rakupp</th><th>mutsu</th></tr></thead><tbody><tr><td>association-rules</td><td>Frequent-sets</td><td>2.34</td><td>1.46</td><td>4.55</td></tr><tr><td>clustering</td><td>Find-clusters</td><td>7.17</td><td>4.84</td><td>42.56</td></tr><tr><td>data-ingestion</td><td>File-imports</td><td>1.05</td><td>0.56</td><td>2.08</td></tr><tr><td>graphs</td><td>Grid-graph-shortest-path</td><td>8.4</td><td>5.99</td><td>24.13</td></tr><tr><td>number-theory</td><td>Brute-force-expressions-search</td><td>34.6</td><td>0.24</td><td>5.61</td></tr><tr><td>numeric-word-forms</td><td>Armenian-number-parsing</td><td>2.9</td><td>0.23</td><td>1.35</td></tr><tr><td>numerical-integration</td><td>1D-integrals</td><td>5.18</td><td>2.18</td><td>7.97</td></tr><tr><td>numerical-integration</td><td>nD-integrals</td><td>1.68</td><td>0.4</td><td>2.08</td></tr><tr><td>parsers</td><td>Geographic-names</td><td>0.64</td><td>0.25</td><td>1.26</td></tr><tr><td>prefix-trees</td><td>Trie-creation</td><td>16.58</td><td>27.4</td><td>51.89</td></tr><tr><td>prefix-trees</td><td>Trie-creation-native</td><td>1.9</td><td>1.77</td><td>9.38</td></tr><tr><td>quantile-regression</td><td>Quantile-regression-fittings</td><td>9.89</td><td>3.12</td><td>12.17</td></tr><tr><td>recommender-systems</td><td>Classification</td><td>6.76</td><td>3.3</td><td>11.68</td></tr><tr><td>stoichiometry</td><td>Balance-chemical-equations</td><td>0.44</td><td>0.06</td><td>0.42</td></tr></tbody></table>
+
+### **On 2026-12-13**
+
+*Time is given in seconds.*
+
+<table border="1"><thead><tr><th>computation-type</th><th>script-name</th><th>rakudo</th><th>rakupp</th><th>mutsu</th></tr></thead><tbody><tr><td>association-rules</td><td>Frequent-sets</td><td>2.25</td><td>1.8</td><td>4.23</td></tr><tr><td>clustering</td><td>Find-clusters</td><td>5.82</td><td>7.05</td><td>52.78</td></tr><tr><td>data-ingestion</td><td>File-imports</td><td>1.02</td><td>0.57</td><td>1.92</td></tr><tr><td>graphs</td><td>Grid-graph-shortest-path</td><td>8.76</td><td>6.24</td><td>29.45</td></tr><tr><td>number-theory</td><td>Brute-force-expressions-search</td><td>34.86</td><td>0.25</td><td>6.31</td></tr><tr><td>numeric-word-forms</td><td>Armenian-number-parsing</td><td>3.12</td><td>0.23</td><td>0.89</td></tr><tr><td>numerical-integration</td><td>1D-integrals</td><td>5.68</td><td>2.27</td><td>8.32</td></tr><tr><td>numerical-integration</td><td>nD-integrals</td><td>1.85</td><td>0.42</td><td>1.98</td></tr><tr><td>parsers</td><td>Geographic-names</td><td>0.7</td><td>0.26</td><td>1.24</td></tr><tr><td>prefix-trees</td><td>Trie-creation</td><td>17.21</td><td>28.27</td><td>60.26</td></tr><tr><td>prefix-trees</td><td>Trie-creation-native</td><td>2.06</td><td>1.84</td><td>10.32</td></tr><tr><td>quantile-regression</td><td>Quantile-regression-fittings</td><td>8.4</td><td>3.2</td><td>12.26</td></tr><tr><td>recommender-systems</td><td>Classification</td><td>6.81</td><td>3.3</td><td>11.63</td></tr><tr><td>stoichiometry</td><td>Balance-chemical-equations</td><td>0.46</td><td>0.34</td><td>0.29</td></tr></tbody></table>
+
+The radial-axis-plot is done with logarithm (`.log(10)`) of the time values:
+
+![](docs/img/Log10-speed-polar-plot-2026-12-13-dark-mode.png)
+
 ### **On 2026-12-12**
 
 *Time is given in seconds.*
