@@ -1,0 +1,16 @@
+[
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"association-rules","script-name":"Frequent-sets.raku","time":3.500974},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"clustering","script-name":"Find-clusters.raku","time":20.313231},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"data-ingestion","script-name":"File-imports.raku","time":1.650223},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"graphs","script-name":"Grid-graph-shortest-path.raku","time":22.848954},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"number-theory","script-name":"Brute-force-expressions-search.raku","time":4.798234},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"numeric-word-forms","script-name":"Armenian-number-parsing.raku","time":0.907233},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"numerical-integration","script-name":"1D-integrals.raku","time":7.446953},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"numerical-integration","script-name":"nD-integrals.raku","time":1.859245},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"parsers","script-name":"Geographic-names.raku","time":1.201276},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"prefix-trees","script-name":"Trie-creation-native.raku","time":7.975880},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"prefix-trees","script-name":"Trie-creation.raku","time":55.152199},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"quantile-regression","script-name":"Quantile-regression-fittings.raku","time":9.653865},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"recommender-systems","script-name":"Classification.raku","time":7.653568},
+  {"implementation":"mutsu","os":"macos (27.3)","date":"2026-12-17","computation-type":"stoichiometry","script-name":"Balance-chemical-equations.raku","time":0.278200}
+]
